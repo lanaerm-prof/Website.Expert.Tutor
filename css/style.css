@@ -508,13 +508,14 @@ section { position: relative; }
 }
 
 .about__inner {
-  display: grid;
-  grid-template-columns: 0.95fr 1.05fr;
-  gap: 80px;
-  align-items: center;
+  display: block;
 }
 
-.about__visual { position: relative; }
+.about__visual {
+  position: relative;
+  max-width: 440px;
+  margin: 32px 0 44px;
+}
 
 .about__photo-frame {
   position: relative;
@@ -559,7 +560,7 @@ section { position: relative; }
   white-space: nowrap;
 }
 
-.about__content { max-width: 640px; }
+.about__content { max-width: 760px; }
 
 .sparkle {
   display: inline-block;
@@ -1498,15 +1499,13 @@ body.form-visible .sticky-cta { transform: translateY(150%); }
 
   .hero { padding-top: 140px; }
   .hero__inner { grid-template-columns: 1fr; gap: 48px; }
-  .hero__visual { max-width: 460px; margin: 0 auto; width: 100%; }
+  .hero__visual { display: none; }
   .hero__content { text-align: center; }
   .hero__sub { margin-left: auto; margin-right: auto; }
   .hero__sub--pills { justify-content: center; }
   .hero__actions { justify-content: center; }
-  .hero__disclaimer { max-width: 460px; }
 
-  .about__inner { grid-template-columns: 1fr; gap: 72px; }
-  .about__visual { max-width: 440px; margin: 0 auto; width: 100%; }
+  .about__visual { max-width: 440px; margin: 32px auto 44px; width: 100%; }
   .about__content { max-width: 100%; }
 
   .contact__inner { grid-template-columns: 1fr; gap: 60px; }
@@ -1522,7 +1521,15 @@ body.form-visible .sticky-cta { transform: translateY(150%); }
   section { padding: 84px 0; }
   .contact { padding: 84px 0 120px; }
 
-  .hero { padding: 128px 0 64px; }
+  .hero { padding: 112px 0 40px; }
+  .hero__inner { gap: 0; }
+  .hero__title { font-size: clamp(28px, 8.2vw, 38px); margin-bottom: 16px; }
+  .capital-quote { font-size: 0.62em; padding: 2px 10px; }
+  .hero__sub--serif { font-size: 15px; line-height: 1.45; margin-bottom: 12px; }
+  .hero__sub--pills { gap: 8px; margin-top: 14px; }
+  .hero__pill { font-size: 12.5px; padding: 7px 12px; gap: 6px; }
+  .hero__actions { margin-top: 18px; gap: 10px; }
+  .hero__actions .btn--lg { padding: 12px 20px; font-size: 14px; width: 100%; }
 
   .geo--oval { width: 220px; height: 300px; }
   .geo--big { width: 300px; height: 300px; }
